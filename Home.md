@@ -4,3 +4,23 @@ The synchronous generators is a conventional machine in the electrical generator
 
 ### Modeling
 
+(...)
+
+## Dual Mode Adaptive Robust Controller (DMARC)
+
+### MRAC
+
+(...)
+
+### VS-MRAC
+
+(...)
+
+### DMARC
+
+(...)
+
+## Results
+
+(...)
+
